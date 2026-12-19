@@ -43,6 +43,7 @@
 - **[GNU Scientific Library (GSL)](https://www.gnu.org/software/gsl/)** - A library for numerical computing in C and C++.
 - **[NLopt](https://nlopt.readthedocs.io/)** - A library for nonlinear optimization using numerical methods.
 - **[SUNDIALS](https://computing.llnl.gov/projects/sundials)** - A suite of solvers for ordinary differential equations (ODEs) and nonlinear systems.
+- [RoundProof](https://github.com/nazeeh111/roundproof) - Formally verified IEEE-754 floating-point optimization and rounding checker using Coq/Flocq and Z3.
 
 ## Optimization
 
